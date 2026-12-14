@@ -1,0 +1,3 @@
+1,ash,sdf,ash@gmail.com,6453387903,1200.0
+1,6,google,abc,67889356756,2000000.0
+1,google,abc,abc@gmail.com,5678923456,500000.0

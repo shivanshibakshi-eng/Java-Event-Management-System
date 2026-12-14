@@ -1,0 +1,21 @@
+====================================
+     EVENT MANAGEMENT REPORT
+====================================
+
+FINANCIAL SUMMARY
+-----------------
+Total Sponsorship: Rs. 2000000.0
+Total Expenses: Rs. 560000.0
+Approved Expenses: Rs. 560000.0
+Pending Expenses: Rs. 0.0
+
+RESOURCE SUMMARY
+----------------
+Number of Budgets: 1
+Total Volunteers: 0
+Attendance Records: 1
+Certificates Generated: 1
+
+====================================
+          END OF REPORT
+====================================
